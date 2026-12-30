@@ -3,26 +3,100 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="AMERUNIVERSE — Future Technology & Software. Beyond Boundaries. Beyond Possibilities. A universe of endless possibilities, innovation, and technology.">
-    <meta name="keywords" content="AMERUNIVERSE, Future Technology, Software, Innovation, Cosmic, Brand Identity">
+
+    <!-- Primary SEO Metadata -->
+    <title>AMERUNIVERSE — Beyond Boundaries. Beyond Possibilities. | Brand Identity</title>
+    <meta name="description" content="AMERUNIVERSE is a preliminary hybrid brand identity—cosmic, minimalist, futuristic, and philosophical—exploring future technology and software. Coming soon.">
+    <meta name="keywords" content="AMERUNIVERSE, Beyond Boundaries Beyond Possibilities, future technology, software identity, cosmic minimalism, coming soon">
     <meta name="author" content="AMERUNIVERSE">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow">
     <meta name="theme-color" content="#030305">
+    <meta name="color-scheme" content="dark">
 
-    <!-- Open Graph / Social SEO -->
-    <meta property="og:title" content="AMERUNIVERSE | Beyond Boundaries. Beyond Possibilities.">
-    <meta property="og:description" content="A preliminary brand identity exploring the intersection of future technology, software, and cosmic possibility.">
+    <!-- Canonical URL (GitHub Pages Root) -->
+    <link rel="canonical" href="https://bbillah058-droid.github.io/ameruniverse/">
+
+    <!-- Favicon & Apple Touch Icon (Relative Paths for GitHub Pages) -->
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+    <link rel="manifest" href="./site.webmanifest">
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:site_name" content="AMERUNIVERSE">
+    <meta property="og:title" content="AMERUNIVERSE — Beyond Boundaries. Beyond Possibilities.">
+    <meta property="og:description" content="Preliminary brand identity exploring future technology and software through cosmic minimalism. Coming soon.">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bbillah058-droid.github.io/ameruniverse/">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://bbillah058-droid.github.io/ameruniverse/assets/og-image.png">
+    <meta property="og:image:alt" content="AMERUNIVERSE — Beyond Boundaries. Beyond Possibilities. Cosmic minimalist brand identity">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
-    <title>AMERUNIVERSE — Beyond Boundaries. Beyond Possibilities.</title>
+    <!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AMERUNIVERSE — Beyond Boundaries. Beyond Possibilities.">
+    <meta name="twitter:description" content="Preliminary hybrid brand identity for future technology and software. Coming soon.">
+    <meta name="twitter:image" content="https://bbillah058-droid.github.io/ameruniverse/assets/og-image.png">
+    <meta name="twitter:image:alt" content="AMERUNIVERSE brand identity preview">
 
-    <!-- Google Fonts: Space Grotesk (Futuristic) & Inter (Minimalist Luxury) -->
+    <!-- Performance: Font Preconnect & Stylesheet -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
 
-    <link rel="stylesheet" href="style.css">
+    <!-- Schema.org JSON-LD: Preliminary Brand Identity (Organization & WebSite) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://bbillah058-droid.github.io/ameruniverse/#organization",
+          "name": "AMERUNIVERSE",
+          "alternateName": "AMERUNIVERSE Brand Identity",
+          "url": "https://bbillah058-droid.github.io/ameruniverse/",
+          "slogan": "Beyond Boundaries. Beyond Possibilities.",
+          "description": "Preliminary brand identity concept for future technology and software. Not an established operating company; future initiatives are coming soon.",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://bbillah058-droid.github.io/ameruniverse/#logo",
+            "url": "https://bbillah058-droid.github.io/ameruniverse/assets/apple-touch-icon.png",
+            "width": 180,
+            "height": 180
+          },
+          "image": {
+            "@id": "https://bbillah058-droid.github.io/ameruniverse/#logo"
+          },
+          "knowsAbout": [
+            "Future Technology",
+            "Software Architecture",
+            "Minimalist Design Systems",
+            "Philosophical Computing"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://bbillah058-droid.github.io/ameruniverse/#website",
+          "url": "https://bbillah058-droid.github.io/ameruniverse/",
+          "name": "AMERUNIVERSE",
+          "description": "Official preliminary brand identity landing page for AMERUNIVERSE.",
+          "inLanguage": "en",
+          "publisher": {
+            "@id": "https://bbillah058-droid.github.io/ameruniverse/#organization"
+          }
+        }
+      ]
+    }
+    </script>
 </head>
 <body>
+    <!-- Skip Link for Accessibility -->
+    <a class="skip-link" href="#main-content" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Skip to main content</a>
+
     <!-- Subtle Cosmic Background Canvas -->
     <canvas id="cosmos-canvas" aria-hidden="true"></canvas>
 
@@ -30,11 +104,11 @@
     <header class="site-header" id="header">
         <div class="container nav-container">
             <a href="#hero" class="brand-logo" aria-label="AMERUNIVERSE Home">
-                <span class="logo-mark"></span>
+                <span class="logo-mark" aria-hidden="true"></span>
                 <span class="logo-text">AMERUNIVERSE</span>
             </a>
 
-            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
                 <span class="bar"></span>
                 <span class="bar"></span>
             </button>
@@ -52,19 +126,19 @@
 
     <main id="main-content">
         <!-- 1. Hero Section -->
-        <section id="hero" class="hero-section">
+        <section id="hero" class="hero-section" aria-labelledby="hero-title">
             <div class="container hero-content">
                 <div class="status-pill reveal">
-                    <span class="pulse-dot"></span>
+                    <span class="pulse-dot" aria-hidden="true"></span>
                     <span>Coming Soon &mdash; Brand Identity</span>
                 </div>
-                <h1 class="hero-title reveal">AMERUNIVERSE</h1>
+                <h1 id="hero-title" class="hero-title reveal">AMERUNIVERSE</h1>
                 <p class="hero-tagline reveal">Beyond Boundaries. Beyond Possibilities.</p>
                 <p class="hero-subtitle reveal">Future Technology &amp; Software</p>
                 <div class="hero-action reveal">
                     <a href="#about" class="btn-minimal" aria-label="Explore Ameruniverse">
                         <span>Explore the Concept</span>
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
                             <line x1="12" y1="5" x2="12" y2="19"></line>
                             <polyline points="19 12 12 19 5 12"></polyline>
                         </svg>
@@ -74,26 +148,26 @@
         </section>
 
         <!-- 2. About Ameruniverse -->
-        <section id="about" class="section">
+        <section id="about" class="section" aria-labelledby="about-heading">
             <div class="container narrow-container">
-                <span class="section-index reveal">01 &mdash; About Ameruniverse</span>
-                <h2 class="section-heading reveal">A universe of endless possibilities, innovation, and technology.</h2>
+                <p class="section-index reveal">01 &mdash; About Ameruniverse</p>
+                <h2 id="about-heading" class="section-heading reveal">A universe of endless possibilities, innovation, and technology.</h2>
                 <p class="section-text reveal">
                     AMERUNIVERSE is an emerging concept and preliminary brand identity dedicated to the frontier of future technology and software. Rather than looking at what exists today, it is framed around what remains undiscovered in the vast expanse of digital evolution.
                 </p>
                 <p class="section-text reveal">
-                    This space represents the beginning of a thought process—an architectural foundation for ideas yet to be built.
+                    This space represents the beginning of a thought process&mdash;an architectural foundation for ideas yet to be built.
                 </p>
             </div>
         </section>
 
         <!-- 3. Our Vision -->
-        <section id="vision" class="section section-alt">
+        <section id="vision" class="section section-alt" aria-labelledby="vision-heading">
             <div class="container">
                 <div class="grid-two">
                     <div class="vision-header reveal">
-                        <span class="section-index">02 &mdash; Our Vision</span>
-                        <h2 class="section-heading">Mapping the unseen architecture of tomorrow.</h2>
+                        <p class="section-index">02 &mdash; Our Vision</p>
+                        <h2 id="vision-heading" class="section-heading">Mapping the unseen architecture of tomorrow.</h2>
                     </div>
                     <div class="vision-body reveal">
                         <p class="section-text">
@@ -109,36 +183,36 @@
         </section>
 
         <!-- 4. Future Horizons -->
-        <section id="horizons" class="section">
+        <section id="horizons" class="section" aria-labelledby="horizons-heading">
             <div class="container">
-                <span class="section-index reveal">03 &mdash; Future Horizons</span>
-                <h2 class="section-heading reveal">Conceptual directions on the horizon.</h2>
+                <p class="section-index reveal">03 &mdash; Future Horizons</p>
+                <h2 id="horizons-heading" class="section-heading reveal">Conceptual directions on the horizon.</h2>
 
                 <div class="horizons-grid">
-                    <article class="horizon-card reveal">
+                    <article class="horizon-card reveal" aria-labelledby="horizon-1-title">
                         <div class="card-top">
                             <span class="card-num">I</span>
                             <span class="card-status">Coming Soon</span>
                         </div>
-                        <h3 class="card-title">Next-Gen Software</h3>
+                        <h3 id="horizon-1-title" class="card-title">Next-Gen Software</h3>
                         <p class="card-text">Exploring minimalist, resilient, and human-centric software paradigms designed for the coming decades.</p>
                     </article>
 
-                    <article class="horizon-card reveal">
+                    <article class="horizon-card reveal" aria-labelledby="horizon-2-title">
                         <div class="card-top">
                             <span class="card-num">II</span>
                             <span class="card-status">Coming Soon</span>
                         </div>
-                        <h3 class="card-title">Intelligent Systems</h3>
+                        <h3 id="horizon-2-title" class="card-title">Intelligent Systems</h3>
                         <p class="card-text">Conceptualizing frameworks where computation operates seamlessly, quietly amplifying human creativity and logic.</p>
                     </article>
 
-                    <article class="horizon-card reveal">
+                    <article class="horizon-card reveal" aria-labelledby="horizon-3-title">
                         <div class="card-top">
                             <span class="card-num">III</span>
                             <span class="card-status">Coming Soon</span>
                         </div>
-                        <h3 class="card-title">Global Digital Canvas</h3>
+                        <h3 id="horizon-3-title" class="card-title">Global Digital Canvas</h3>
                         <p class="card-text">Envisioning borderless platforms connected through universal design standards and effortless accessibility.</p>
                     </article>
                 </div>
@@ -146,29 +220,30 @@
         </section>
 
         <!-- 5. Brand Philosophy -->
-        <section id="philosophy" class="section section-alt">
+        <section id="philosophy" class="section section-alt" aria-labelledby="philosophy-heading">
             <div class="container narrow-container">
-                <span class="section-index reveal">04 &mdash; Brand Philosophy</span>
+                <p class="section-index reveal">04 &mdash; Brand Philosophy</p>
+                <h2 id="philosophy-heading" class="section-heading reveal" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;">Brand Philosophy</h2>
                 <blockquote class="philosophy-quote reveal">
                     &ldquo;Just as the cosmos expands without asking permission from its borders, true innovation begins where familiar rules end.&rdquo;
                 </blockquote>
 
-                <div class="pillars-grid reveal">
-                    <div class="pillar">
-                        <span class="pillar-label">Cosmic</span>
-                        <span class="pillar-desc">Thinking in vast scales and timeless arcs.</span>
+                <div class="pillars-grid reveal" role="list" aria-label="Core Brand Identity Pillars">
+                    <div class="pillar" role="listitem">
+                        <h3 class="pillar-label">Cosmic</h3>
+                        <p class="pillar-desc">Thinking in vast scales and timeless arcs.</p>
                     </div>
-                    <div class="pillar">
-                        <span class="pillar-label">Minimalist</span>
-                        <span class="pillar-desc">Removing noise to let essence speak.</span>
+                    <div class="pillar" role="listitem">
+                        <h3 class="pillar-label">Minimalist</h3>
+                        <p class="pillar-desc">Removing noise to let essence speak.</p>
                     </div>
-                    <div class="pillar">
-                        <span class="pillar-label">Philosophical</span>
-                        <span class="pillar-desc">Questioning why before deciding how.</span>
+                    <div class="pillar" role="listitem">
+                        <h3 class="pillar-label">Philosophical</h3>
+                        <p class="pillar-desc">Questioning why before deciding how.</p>
                     </div>
-                    <div class="pillar">
-                        <span class="pillar-label">Innovative</span>
-                        <span class="pillar-desc">Building toward the unimagined.</span>
+                    <div class="pillar" role="listitem">
+                        <h3 class="pillar-label">Innovative</h3>
+                        <p class="pillar-desc">Building toward the unimagined.</p>
                     </div>
                 </div>
             </div>
@@ -189,6 +264,10 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <noscript>
+        <p style="text-align:center;padding:1rem;color:#9a9aa5;font-size:0.85rem;">JavaScript is disabled; static brand identity content remains fully accessible.</p>
+    </noscript>
+
+    <script src="./script.js" defer></script>
 </body>
 </html>
