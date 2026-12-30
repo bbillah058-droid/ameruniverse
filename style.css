@@ -1,0 +1,563 @@
+/* ============================================
+   AMERUNIVERSE — Minimalist Cosmic Design System
+   Mobile-First Architecture
+   ============================================ */
+
+:root {
+    --bg-primary: #030305;
+    --bg-secondary: #07070c;
+    --bg-card: rgba(255, 255, 255, 0.025);
+    --border-subtle: rgba(255, 255, 255, 0.08);
+    --border-hover: rgba(255, 255, 255, 0.22);
+
+    --text-primary: #f5f5f7;
+    --text-secondary: #9a9aa5;
+    --text-muted: #5c5c66;
+
+    --accent-glow: rgba(180, 200, 255, 0.14);
+    --accent-line: rgba(255, 255, 255, 0.7);
+
+    --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+    --container-max: 1140px;
+    --container-narrow: 760px;
+    --transition: 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Reset */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    overflow-x: hidden;
+    line-height: 1.7;
+    position: relative;
+}
+
+/* Cosmic Canvas */
+#cosmos-canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+    background: radial-gradient(circle at 50% 0%, #0d1020 0%, #030305 60%);
+}
+
+/* Containers */
+.container {
+    width: 100%;
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.narrow-container {
+    max-width: var(--container-narrow);
+}
+
+/* Header & Navigation */
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    padding: 1.25rem 0;
+    transition: background-color var(--transition), backdrop-filter var(--transition), border-color var(--transition);
+    border-bottom: 1px solid transparent;
+}
+
+.site-header.scrolled {
+    background-color: rgba(3, 3, 5, 0.78);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom-color: var(--border-subtle);
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    text-decoration: none;
+    color: var(--text-primary);
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0.24em;
+}
+
+.logo-mark {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--text-primary);
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.7);
+}
+
+/* Mobile Menu Button */
+.menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    width: 32px;
+    height: 32px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 110;
+}
+
+.menu-toggle .bar {
+    width: 100%;
+    height: 1px;
+    background-color: var(--text-primary);
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.menu-toggle[aria-expanded="true"] .bar:first-child {
+    transform: translateY(3.5px) rotate(45deg);
+}
+
+.menu-toggle[aria-expanded="true"] .bar:last-child {
+    transform: translateY(-3.5px) rotate(-45deg);
+}
+
+/* Mobile Nav Overlay */
+.primary-nav {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(3, 3, 5, 0.97);
+    backdrop-filter: blur(20px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.35s ease;
+}
+
+.primary-nav.open {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.25rem;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+    color: var(--text-primary);
+}
+
+/* Hero Section */
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 7rem 0 4rem;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.4rem 0.95rem;
+    border: 1px solid var(--border-subtle);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.02);
+    font-size: 0.72rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    margin-bottom: 2.2rem;
+}
+
+.pulse-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #d8e4ff;
+    box-shadow: 0 0 8px rgba(216, 228, 255, 0.8);
+    animation: pulse 2.6s infinite ease-in-out;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 0.45; transform: scale(0.9); }
+    50% { opacity: 1; transform: scale(1.15); }
+}
+
+.hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(2.1rem, 8vw, 5.25rem);
+    font-weight: 400;
+    letter-spacing: 0.28em;
+    line-height: 1.15;
+    padding-left: 0.28em; /* balances visual centering of letter-spacing */
+    background: linear-gradient(180deg, #ffffff 0%, #8e94a8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1.5rem;
+}
+
+.hero-tagline {
+    font-family: var(--font-display);
+    font-size: clamp(1rem, 2.6vw, 1.35rem);
+    font-weight: 300;
+    letter-spacing: 0.08em;
+    color: var(--text-primary);
+    margin-bottom: 0.65rem;
+}
+
+.hero-subtitle {
+    font-size: 0.85rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 3rem;
+}
+
+.btn-minimal {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.85rem 1.8rem;
+    border: 1px solid var(--border-subtle);
+    border-radius: 999px;
+    text-decoration: none;
+    color: var(--text-primary);
+    font-size: 0.8rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    transition: border-color var(--transition), background-color var(--transition), transform var(--transition);
+}
+
+.btn-minimal:hover,
+.btn-minimal:focus-visible {
+    border-color: var(--border-hover);
+    background-color: rgba(255, 255, 255, 0.05);
+    transform: translateY(-2px);
+}
+
+/* Sections */
+.section {
+    padding: 6rem 0;
+    border-top: 1px solid var(--border-subtle);
+}
+
+.section-alt {
+    background-color: rgba(7, 7, 12, 0.65);
+}
+
+.section-index {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 1.5rem;
+}
+
+.section-heading {
+    font-family: var(--font-display);
+    font-size: clamp(1.65rem, 4vw, 2.65rem);
+    font-weight: 400;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    color: var(--text-primary);
+    margin-bottom: 1.75rem;
+}
+
+.section-text {
+    font-size: 1rem;
+    font-weight: 300;
+    color: var(--text-secondary);
+    margin-bottom: 1.25rem;
+    max-width: 65ch;
+}
+
+/* Vision Grid */
+.grid-two {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+}
+
+.vision-note {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border: 1px solid var(--border-subtle);
+    background-color: var(--bg-card);
+}
+
+.badge-soon {
+    display: inline-block;
+    font-size: 0.68rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #d8e4ff;
+    margin-bottom: 0.65rem;
+}
+
+.vision-note p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    font-weight: 300;
+}
+
+/* Future Horizons Cards */
+.horizons-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    margin-top: 2.5rem;
+}
+
+.horizon-card {
+    padding: 2rem;
+    border: 1px solid var(--border-subtle);
+    background-color: var(--bg-card);
+    transition: border-color var(--transition), transform var(--transition);
+}
+
+.horizon-card:hover {
+    border-color: var(--border-hover);
+    transform: translateY(-4px);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2.25rem;
+}
+
+.card-num {
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    letter-spacing: 0.14em;
+    color: var(--text-muted);
+}
+
+.card-status {
+    font-size: 0.68rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    padding: 0.25rem 0.6rem;
+    border: 1px solid var(--border-subtle);
+    border-radius: 999px;
+}
+
+.card-title {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: var(--text-primary);
+    margin-bottom: 0.85rem;
+}
+
+.card-text {
+    font-size: 0.92rem;
+    font-weight: 300;
+    color: var(--text-secondary);
+}
+
+/* Philosophy Section */
+.philosophy-quote {
+    font-family: var(--font-display);
+    font-size: clamp(1.35rem, 3.2vw, 2.1rem);
+    font-weight: 300;
+    line-height: 1.4;
+    color: var(--text-primary);
+    margin-bottom: 3.5rem;
+    padding-left: 1.5rem;
+    border-left: 1px solid var(--accent-line);
+}
+
+.pillars-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--border-subtle);
+}
+
+.pillar {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.pillar-label {
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--text-primary);
+}
+
+.pillar-desc {
+    font-size: 0.88rem;
+    font-weight: 300;
+    color: var(--text-secondary);
+}
+
+/* Footer */
+.site-footer {
+    border-top: 1px solid var(--border-subtle);
+    padding: 3.5rem 0;
+    background-color: var(--bg-primary);
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.footer-logo {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    letter-spacing: 0.24em;
+    color: var(--text-primary);
+    margin-bottom: 0.4rem;
+}
+
+.footer-tagline {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+}
+
+.footer-status {
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    margin-bottom: 0.35rem;
+}
+
+.footer-copy {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+/* Scroll Reveal Animation */
+.reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+    .pulse-dot { animation: none; }
+}
+
+/* Desktop Breakpoint */
+@media (min-width: 768px) {
+    .menu-toggle {
+        display: none;
+    }
+
+    .primary-nav {
+        position: static;
+        background: transparent;
+        backdrop-filter: none;
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .nav-list {
+        flex-direction: row;
+        gap: 2.5rem;
+    }
+
+    .nav-link {
+        font-size: 0.75rem;
+        letter-spacing: 0.18em;
+    }
+
+    .section {
+        padding: 8.5rem 0;
+    }
+
+    .grid-two {
+        grid-template-columns: 1fr 1.15fr;
+        gap: 4.5rem;
+        align-items: start;
+    }
+
+    .horizons-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+    }
+
+    .pillars-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 2rem;
+    }
+
+    .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-end;
+    }
+
+    .footer-meta {
+        text-align: right;
+    }
+}
