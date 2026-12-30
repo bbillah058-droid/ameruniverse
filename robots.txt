@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://bbillah058-droid.github.io/ameruniverse/sitemap.xml
